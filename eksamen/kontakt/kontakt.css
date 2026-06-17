@@ -1,0 +1,143 @@
+body{
+  
+    background-color: #F9EED8;
+    margin-top: 0;
+    margin: 0;
+
+    align-content: center;
+}
+
+header{
+    width: 100%;
+    background-color: #B1302B;
+padding: 10px;
+    border-bottom: 20px solid #1C223A;
+}
+header img{
+    width: 50px;
+    height: 50px;
+}
+ul{
+    list-style-type: none;
+    margin: 40px;
+    Padding: 0px;
+    background-color: #B1302B;
+    display: flex;
+    float: right;
+    
+}
+ul li a{
+    display: block;
+    background-color: #F9EED8;
+color: #1C223A;
+padding: 5px 10px;
+text-decoration: none;
+border-radius: 10px;
+border-style: solid;
+border-color:#1C223A;
+font-family: special elite;
+font-size: 20px;
+}
+
+ul li a:hover{
+    background-color:#94B38A;
+       color:#1C223A;
+}
+
+
+.contact-container{
+    background-color: #FCDA82;
+    max-width: 700px;
+    width: 100%;
+    padding: 30px;
+    
+}
+
+.contact-container h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color:#1C223A;
+    font-size: 30px;
+    font-family: special elite;
+    
+}
+.form-group{
+    margin-bottom: 25px;
+    font-family: special elite;
+    padding-right: 35px;
+
+} 
+input, textarea{
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #1C223A;
+    font-size: 20px;
+    background-color: #F9EED8;
+    font-family: manrope;
+} 
+
+input:focus, textarea:focus{
+border-color: #B1302B;
+}
+textarea{
+    resize: vertical;
+    min-height: 130px;
+}
+
+button{
+display: block;
+background-color:#F9EED8;
+border: solid 2px #1C223A;
+padding: 10px 15px;
+border-radius: 10px;
+font-size: 20px;
+font-family: special elite;
+}
+
+button:hover{
+    background-color: #94B38A;
+}
+
+.skilt img{
+    height: 400px;
+    width: 400px;
+    position: fixed;
+  bottom: 0;
+  right: 0;
+}
+
+footer{
+    background-color: #B1302B;
+    padding: 20px;
+    border-top: solid 20px #1C223A;
+    width: 98%;
+}
+
+ol{
+    list-style-type: none;
+    font-size: 20px;
+    color: #F9EED8;
+    font-family: manrope;
+    margin: 0px;
+}
+
+
+@media screen and (max-width: 950px) {
+.contact-container{
+max-width: 500px;
+width: 100%;
+
+}
+}
+@media screen and (max-width: 660px){
+.contact-container{
+
+    max-width: 300px;
+    width: 100%;
+}
+.skilt img{
+    height: 200px;
+    width: 200px;
+
+}
+}

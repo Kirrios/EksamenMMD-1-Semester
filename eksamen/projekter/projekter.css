@@ -1,0 +1,123 @@
+body{
+  
+    margin-top: 0px;
+    padding: 0px;
+    background-color: #F9EED8;
+    margin: 0px;
+    cursor:url('Paw.png'), auto;
+}
+header{
+    width: 100%;
+    background-color: #B1302B;
+padding: 10px;
+    border-bottom: 20px solid #1C223A;
+}
+header img{
+    width: 50px;
+    height: 50px;
+}
+ul{
+    list-style-type: none;
+    margin: 40px;
+    Padding: 0px;
+    background-color: #B1302B;
+    display: flex;
+    float: right;
+    
+}
+ul li a{
+    display: block;
+    background-color: #F9EED8;
+color: #1C223A;
+padding: 5px 10px;
+text-decoration: none;
+border-radius: 10px;
+border-style: solid;
+border-color:#1C223A;
+font-family: special elite;
+font-size: 20px;
+}
+
+ul li a:hover{
+    background-color:#94B38A;
+       color:#1C223A;
+}
+
+
+
+
+article img{ width: 100%}
+
+.grid{
+    margin: 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 40px;
+  
+padding: 70px;
+}
+.grid > article{
+    background-color: #F7F4EE;
+    border-style: solid;
+    border-width: 15px;
+    border-color: #F7F4EE;
+    box-shadow: 0px 0px 6px 3px #DDC8AA;
+
+}
+
+.grid > article:hover {
+ transform: rotate(-7deg);
+}
+.grid >article text{
+padding: 20px
+}
+h2{
+    font-family: special elite;
+}
+
+p{
+    font-family: manrope;
+}
+
+.container{
+margin: 20px;
+} 
+
+footer{
+    background-color: #B1302B;
+    padding: 20px;
+    border-top: solid 20px #1C223A;
+}
+
+ol{
+    list-style-type: none;
+    font-size: 20px;
+    color: #F9EED8;
+    font-family: manrope;
+}
+
+
+
+@media screen and (max-width: 950px) {
+
+    .grid{
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+padding: 50px;
+margin: 20px;
+}
+}
+
+@media screen and (max-width: 660px){
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+
+}
+
+
+
+
+
